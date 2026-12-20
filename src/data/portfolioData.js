@@ -41,7 +41,7 @@ export const PROJECTS = [
     summary:
       'Production-grade social network with rotating JWT auth, GitHub OAuth 2.0, bidirectional friend graphs, nested comment threads, quote reposts, and live Socket.io notifications.',
     stack: ['React 19', 'Express 5', 'PostgreSQL', 'Prisma 6', 'Socket.io 4', 'Tailwind v4'],
-    repoUrl: 'https://github.com/Tarunpvs03-hub',
+    repoUrl: null,
     liveUrl: null,
     statusLabel: 'Capstone · Local & Docker Ready',
     accent: 'from-teal-500/20 via-cyan-500/10 to-transparent',
@@ -67,9 +67,9 @@ export const PROJECTS = [
     summary:
       'Low-latency chat platform supporting 1-on-1 DMs and public/private channels, live typing indicators, read receipts, and multi-tab online user presence.',
     stack: ['Node.js', 'Express 5', 'Socket.io', 'Prisma 6', 'PostgreSQL', 'React 19'],
-    repoUrl: 'https://github.com/Tarunpvs03-hub',
-    liveUrl: null,
-    statusLabel: 'Full-Stack · WebSockets',
+    repoUrl: 'https://github.com/Tarunpvs03-hub/Vibe',
+    liveUrl: 'https://vibe-xe8y.onrender.com',
+    statusLabel: 'Live on Render · WebSockets',
     accent: 'from-indigo-500/20 via-sky-500/10 to-transparent',
     deepDive: {
       why: 'Engineered to master WebSocket room architecture, multi-tab connection state, and optimistic UI updates alongside strict JWT authentication.',
@@ -93,7 +93,7 @@ export const PROJECTS = [
     summary:
       'Cloud drive featuring recursive nested folder hierarchies, inline previews for PDFs/media/code, storage quota analytics, and time-expiring public share links.',
     stack: ['Node.js', 'Express 5', 'PostgreSQL', 'Prisma', 'Passport.js', 'Multer'],
-    repoUrl: 'https://github.com/Tarunpvs03-hub',
+    repoUrl: 'https://github.com/Tarunpvs03-hub/Nova-Drive',
     liveUrl: null,
     statusLabel: '26 Automated Tests',
     accent: 'from-emerald-500/20 via-teal-500/10 to-transparent',
@@ -119,7 +119,7 @@ export const PROJECTS = [
     summary:
       'Tactical "Where’s Waldo" engine with zero client-side coordinates, server-verified elapsed timers, single-use completion tokens, and Web Audio API sound synthesis.',
     stack: ['Node.js', 'Express', 'PostgreSQL', 'Prisma', 'Web Audio API', 'CSS'],
-    repoUrl: 'https://github.com/Tarunpvs03-hub',
+    repoUrl: null,
     liveUrl: null,
     statusLabel: '18 Anti-Cheat Tests',
     accent: 'from-amber-500/20 via-orange-500/10 to-transparent',
@@ -145,7 +145,7 @@ export const PROJECTS = [
     summary:
       'Exclusive community board where guests read anonymous dispatches while verified club members and admins unlock author identities, timestamps, and moderation powers.',
     stack: ['Express', 'PostgreSQL', 'Passport.js', 'connect-pg-simple', 'EJS', 'bcryptjs'],
-    repoUrl: 'https://github.com/Tarunpvs03-hub',
+    repoUrl: null,
     liveUrl: 'https://members-only-clubhouse.onrender.com',
     statusLabel: 'Live on Render',
     accent: 'from-violet-500/20 via-purple-500/10 to-transparent',
@@ -170,7 +170,7 @@ export const PROJECTS = [
     summary:
       'Interactive React resume builder featuring real-time preview, switchable templates, LocalStorage persistence, sample data seeding, and instant PDF export.',
     stack: ['React 19', 'Vite', 'JavaScript', 'CSS3', 'react-to-print'],
-    repoUrl: 'https://github.com/Tarunpvs03-hub/cv-application',
+    repoUrl: 'https://github.com/Tarunpvs03-hub/react-resume-studio',
     liveUrl: 'https://react-resume-studio.onrender.com',
     statusLabel: 'Live on Render',
     accent: 'from-rose-500/20 via-pink-500/10 to-transparent',

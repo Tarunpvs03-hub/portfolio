@@ -95,4 +95,3 @@ Because the app compiles to static assets in `dist/`, it deploys cleanly on any 
 - **Vercel / Netlify:** Connect the repository, set build command to `npm run build`, and output directory to `dist`.
 - **Render (Static Site):** Build command `npm run build`, publish directory `dist`.
 - **GitHub Pages:** Set `base` in `vite.config.js` if deploying to a subpath repository, then publish `dist/`.
-# portfolio
